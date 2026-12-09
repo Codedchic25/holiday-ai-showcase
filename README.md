@@ -1,6 +1,6 @@
 # 🎄 Holiday AI Engineering Showcase — Winter Edition
 
-[![Launch Holiday Demo](https://img.shields.io/badge/%F0%9F%A5%82_Launch_Holiday_Showcase-Audio_%26_Live_Demo-00FFA3?style=for-the-badge&v=2)](https://glowing-yodel-pjqg9j5qjg5qc65xv-8502.app.github.dev/)
+[![Launch Holiday Demo](https://img.shields.io/badge/%F0%9F%A5%82_Launch_Holiday_Showcase-Audio_%26_Live_Demo-00FFA3?style=for-the-badge&v=2)](https://holiday-ai-showcase.streamlit.app/)
 
 An interactive **Python 3.12 & Streamlit** showcase uniting three end-to-end **Applied AI, Data Engineering, and MLOps** systems in a festive winter demo.
 ---
